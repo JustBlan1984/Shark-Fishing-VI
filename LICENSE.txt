@@ -1,0 +1,35 @@
+Shark Fishing VI
+Copyright (c) 2026 CriminalGamer84 (github.com/JustBlan1984). All rights reserved.
+
+You may:
+- download Shark Fishing VI from its official GitHub page, or from the page
+  CriminalGamer84 posted for it on gta6-mods.fr, and use it, free of charge,
+  for your own personal, non-commercial play;
+- change your own copy for your own use, as long as you don't share it;
+- show the mod in videos, streams, screenshots and reviews, monetized or not.
+  A link to the official page is appreciated.
+
+Without written permission from CriminalGamer84, you may not:
+- re-upload, mirror, share or redistribute the mod or any part of it, changed
+  or unchanged;
+- include it or any part of it in another mod, mod pack, launcher or download;
+- publish modified versions, or use its code, pictures or sounds in other work;
+- sell it or put it behind a paywall;
+- remove this notice or present the mod as your own.
+
+To share the mod, link to:
+https://github.com/JustBlan1984/Shark-Fishing-VI
+To ask for permission, open an issue there.
+
+These terms do not limit rights you have by law or under GitHub's Terms of
+Service.
+
+This license covers only the original parts of Shark Fishing VI. The VISE SDK
+is Copyright (c) 2026 letilav0 and stays under the MIT License; see
+VISE-LICENSE.txt. Grand Theft Auto and everything belonging to the game are the
+property of their owners. This is an unofficial fan mod, not affiliated with
+or endorsed by Rockstar Games or Take-Two Interactive.
+
+THE MOD IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. TO THE EXTENT THE
+LAW ALLOWS, CRIMINALGAMER84 IS NOT LIABLE FOR ANY DAMAGE OR LOSS, INCLUDING
+LOST SAVES, THAT COMES FROM USING IT.
